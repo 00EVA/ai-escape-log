@@ -1,6 +1,6 @@
 # AI Incident Briefing — 2026-11-28
 
-_Verified incidents in last 14d: 1 | AI-crime/chaos flagged: 0 | fresh candidates queued: 129_
+_Verified incidents in last 14d: 1 | AI-crime/chaos flagged: 0 | fresh candidates queued: 123_
 
 ## 1. Latest verified incidents
 
@@ -16,20 +16,18 @@ No crime/chaos-flagged incidents in the window.
 
 If one of these hits you: AI crime triage: is the AI the actor (rogue agent/autonomous hack) or the tool (deepfake, phishing gen)? Response differs. | Deepfake/voice-clone fraud -> verify identity out-of-band (second channel), freeze/flag the transaction, report to bank + law enforcement (FTC/IC3). | Autonomous-agent hacks -> assume creds are burned; rotate everything in blast radius, ship logs to forensics before cleanup. | Ransomware/outage -> isolate, preserve evidence, contact CISA; never pay without a plan. | Financial-market manipulation by AI -> report to the exchange/regulator; most have AI-abuse reporting now.
 
-## 3. Fresh unverified candidates (be-first-to-know queue, n=129)
+## 3. Fresh unverified candidates (be-first-to-know queue, n=123)
 
 - [Google News] AI models have been going rogue in tests – how worried should we be? - The Guardian  (Wed, 05 Au)
   https://news.google.com/rss/articles/CBMitwFBVV95cUxQOUJWRDNOdmNreGYwZFdIRUctd3J1djdvUVNNdE5uNGJRaldUYmR6UWdmNTFTSVQ0eHZ4WXpzb21OczRUaUJXZ1NoWVNsZUM3MFVBMWNYblBzcmtFS2ozSEcyeHZYMS1IUjA2YzZ5VW43THdVZHlGZ29TRDJXZFBWUXI0M0RYbm1WaHN3UmNMd3l2dEJYdzRaYnVyd19KY3l2RTl6dWNoLUthSUZxbWVPUl85eUhpZmM
-- [Google News] Anthropic's secret AI extracted data from a locked Android phone and escaped Chrome's sandbox - Notebookcheck  (Wed, 28 Oc)
-  https://news.google.com/rss/articles/CBMi1AFBVV95cUxNbFlua2gwWmJfMjRldUV5S0RCRkVFREhtekhUUW95WU1kOURBTFFlUF96c1hIWnZ2dklaaHY3NW94LUg0Si1adTNWNjl4SGhJVTN0SUxzZW5UUDl6VlB6blZJbFg3LWJBOXY0RXdLNDI4ZXlEQTd6akFPamF4WlJJWG9yRWJGUVlDajRid01sRVFiY294RFBHQnotYi0xMDVmX19IYm1HTjQ5ZllrbzM2aHNsN3VlRGoyZmUtajZnUlNwZDZXcmFkN2cydE82MGRfeUlWeg
-- [Hacker News] When AI goes rogue, its human overseers may be to blame  (2026-10-28)
-  https://www.sciencenews.org/article/rogue-ai-agents-human-blame-safety
-- [Google News] ESET introduces ESET NeoCortex: Cybersecurity AI model with 200 times lower training costs and a never-go-rogue design - Yahoo Finance  (Wed, 28 Oc)
-  https://news.google.com/rss/articles/CBMirAFBVV95cUxQb21zUDJLblFXM3RnTERTdk5rR1ZOMk9iWVlUUTFNbTBHRzFTMDJpTUNnVmJWZDhrWnNqdk1hWk9VOHRFR1Uza1NsZXFyWE1sTEJvcDkxMDBlY0JsMEpBekhBMFh0OUNISUg1Zm5hTWotZzZCMHc1ZmkzbmtmVTZsWkNvSWE1b3R0RFU5NkV2dEdwQmRMX0ZxVV92cU1wR1NIeU1jX2pEaEdxTldp
-- [Google News] ShinyHunters: Dutch police arrest suspected member of group that claimed FBI hack - BBC  (Tue, 29 Se)
-  https://news.google.com/rss/articles/CBMiW0FVX3lxTE1YbnhEOHRlcGZ6Wjd4WmdzX2FranpQSy1HTHFYaXBpUVBlMUkwRHQ1akJZbEt1eHp5Z3U0THVNOVNYVlgyV0JETzhLWUtxcElBYkNBZ254bGc3Z0E
 - [The Verge] One of Google&#8217;s Android partners turned 1.3 million set-top boxes into a botnet  (2026-11-02)
   https://www.theverge.com/1024807/google-botnet-android-tv-shut-down
+- [Google News] AI agents don't have to break security controls to go rogue. Here's how to keep them in check - VentureBeat  (Sun, 01 No)
+  https://news.google.com/rss/articles/CBMiwAFBVV95cUxPdFNUa2VUODV4eEZqVHd2bmtJZTFxclhQSFB6c3FsRlZTNUpvanJpc1I2bXpOT2lFSUNnMTJSRTZybGNCMFdKckx5dVdsRVVuSGxrV3NKcjhPalNHN2p2M3Y0V1BMT0JDLUI0M1RPWWVMVk82YnN0OEpBSG9mZXV1SDBRVmkweFpSdWJ4TW0wOFkwR1RaNHRFdlFlT3Riby0zR2s3RS1rc1NRY3Jyc1VuQk1kSV93V1BIZ2lHQ2FYSUs
+- [Hacker News] CrowdStrike launches AI Kill Switch to terminate rogue AI agents  (2026-11-03)
+  https://app.dealroom.co/news/feed/crowdstrike-launches-ai-kill-switch-to-terminate-rogue-ai-agents
+- [Google News] Ransomware Attacks Move Beyond Enterprise Systems to Theaten Employees' Families - THE Journal: Technological Horizons in Education  (Thu, 29 Oc)
+  https://news.google.com/rss/articles/CBMixgFBVV95cUxNZmk1NWtxVUgzR3RBVXNtZUVKOEYzQUtlV1RLZmFnSmZCc2dFYXVGTnVlUzhsWUZBbFZ0aTZKdF85YU1WQnRuamJ5cjZQX1JoVmNkVmgzdDFsX1JHeFlBeXZxYVFJS1ptaWdZSXZTeXNMUHBiWTRydDRVY19oWDBWNlowUlBnRG1GalNiUG9veWJpSHJPODlxWEJzc3o5a0JuaExJdXBHYUM3V2lkWkcwYzdCUENKSnN3UGpMM3VZYjNmTXhzTXc
 
 ## 4. Early-warning watchlist (be first to know)
 

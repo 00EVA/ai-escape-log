@@ -43693,5 +43693,145 @@
     "first_seen": "2026-11-27",
     "reason": "duplicate",
     "archived_at": "2026-11-27"
+  },
+  {
+    "title": "Anthropic's secret AI extracted data from a locked Android phone and escaped Chrome's sandbox - Notebookcheck",
+    "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNbFlua2gwWmJfMjRldUV5S0RCRkVFREhtekhUUW95WU1kOURBTFFlUF96c1hIWnZ2dklaaHY3NW94LUg0Si1adTNWNjl4SGhJVTN0SUxzZW5UUDl6VlB6blZJbFg3LWJBOXY0RXdLNDI4ZXlEQTd6akFPamF4WlJJWG9yRWJGUVlDajRid01sRVFiY294RFBHQnotYi0xMDVmX19IYm1HTjQ5ZllrbzM2aHNsN3VlRGoyZmUtajZnUlNwZDZXcmFkN2cydE82MGRfeUlWeg",
+    "source": "Google News",
+    "date": "Wed, 28 Oc",
+    "snippet": "<a href=\"https://news.google.com/rss/articles/CBMi1AFBVV95cUxNbFlua2gwWmJfMjRldUV5S0RCRkVFREhtekhUUW95WU1kOURBTFFlUF96c1hIWnZ2dklaaHY3NW94LUg0Si1adTNWNjl4SGhJVTN0SUxzZW5UUDl6VlB6blZJbFg3LWJBOXY0RXdLNDI4ZXlEQTd6akFPamF4WlJJWG9yRWJGUVlDajRid01sRVFiY294RFBHQnotYi0xMDVmX19IYm1HTjQ5ZllrbzM2aHNsN3VlRGoyZm",
+    "first_seen": "2026-10-28",
+    "reason": "expired",
+    "archived_at": "2026-11-28"
+  },
+  {
+    "title": "CISA KEV: Broadcom VMWare ESX Insufficient Logging Vulnerability",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-41709",
+    "source": "CISA KEV catalog",
+    "date": "2026-10-28",
+    "snippet": "CVE-2026-41709 | Broadcom VMware ESX | Broadcom VMWare ESX contains an insufficient logging vulnerability that could allow a malicious actor with admin access to perform certain operations without being logged.",
+    "first_seen": "2026-10-28",
+    "reason": "expired",
+    "archived_at": "2026-11-28"
+  },
+  {
+    "title": "CISA KEV: Linux Kernel Missing Initialization of a Variable Vulnerability",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-46300",
+    "source": "CISA KEV catalog",
+    "date": "2026-10-28",
+    "snippet": "CVE-2026-46300 | Linux Kernel | Linux Kernel contains a missing initialization of a variable vulnerability that could allow for unintended modification of page-cache-backed data via failure to preserve the shared-fragment marker during socket buffer coalescing, causing ESP input processing to decrypt shared fragments in place. Thi",
+    "first_seen": "2026-10-28",
+    "reason": "expired",
+    "archived_at": "2026-11-28"
+  },
+  {
+    "title": "When AI goes rogue, its human overseers may be to blame",
+    "url": "https://www.sciencenews.org/article/rogue-ai-agents-human-blame-safety",
+    "source": "Hacker News",
+    "date": "2026-10-28",
+    "snippet": "",
+    "first_seen": "2026-10-28",
+    "reason": "expired",
+    "archived_at": "2026-11-28"
+  },
+  {
+    "title": "ESET introduces ESET NeoCortex: Cybersecurity AI model with 200 times lower training costs and a never-go-rogue design - Yahoo Finance",
+    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQb21zUDJLblFXM3RnTERTdk5rR1ZOMk9iWVlUUTFNbTBHRzFTMDJpTUNnVmJWZDhrWnNqdk1hWk9VOHRFR1Uza1NsZXFyWE1sTEJvcDkxMDBlY0JsMEpBekhBMFh0OUNISUg1Zm5hTWotZzZCMHc1ZmkzbmtmVTZsWkNvSWE1b3R0RFU5NkV2dEdwQmRMX0ZxVV92cU1wR1NIeU1jX2pEaEdxTldp",
+    "source": "Google News",
+    "date": "Wed, 28 Oc",
+    "snippet": "<a href=\"https://news.google.com/rss/articles/CBMirAFBVV95cUxQb21zUDJLblFXM3RnTERTdk5rR1ZOMk9iWVlUUTFNbTBHRzFTMDJpTUNnVmJWZDhrWnNqdk1hWk9VOHRFR1Uza1NsZXFyWE1sTEJvcDkxMDBlY0JsMEpBekhBMFh0OUNISUg1Zm5hTWotZzZCMHc1ZmkzbmtmVTZsWkNvSWE1b3R0RFU5NkV2dEdwQmRMX0ZxVV92cU1wR1NIeU1jX2pEaEdxTldp?oc=5\" target=\"_bl",
+    "first_seen": "2026-10-28",
+    "reason": "expired",
+    "archived_at": "2026-11-28"
+  },
+  {
+    "title": "ShinyHunters: Dutch police arrest suspected member of group that claimed FBI hack - BBC",
+    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1YbnhEOHRlcGZ6Wjd4WmdzX2FranpQSy1HTHFYaXBpUVBlMUkwRHQ1akJZbEt1eHp5Z3U0THVNOVNYVlgyV0JETzhLWUtxcElBYkNBZ254bGc3Z0E",
+    "source": "Google News",
+    "date": "Tue, 29 Se",
+    "snippet": "<a href=\"https://news.google.com/rss/articles/CBMiW0FVX3lxTE1YbnhEOHRlcGZ6Wjd4WmdzX2FranpQSy1HTHFYaXBpUVBlMUkwRHQ1akJZbEt1eHp5Z3U0THVNOVNYVlgyV0JETzhLWUtxcElBYkNBZ254bGc3Z0E?oc=5\" target=\"_blank\">ShinyHunters: Dutch police arrest suspected member of group that claimed FBI hack</a>&nbsp;&nbsp;<font c",
+    "first_seen": "2026-10-28",
+    "reason": "expired",
+    "archived_at": "2026-11-28"
+  },
+  {
+    "title": "Fleet of AI agents used httpbin to get past their sandbox",
+    "url": "https://kennethreitz.org/essays/2026-10-20-i_built_the_escape_hatch",
+    "source": "Hacker News",
+    "date": "2026-10-20",
+    "snippet": "",
+    "first_seen": "2026-11-28",
+    "reason": "duplicate",
+    "archived_at": "2026-11-28"
+  },
+  {
+    "title": "Show HN: Leaks.md – anonymous, encrypted whistleblowing for AI agents",
+    "url": "https://leaks.md/",
+    "source": "Hacker News",
+    "date": "2026-10-07",
+    "snippet": "leaks.md is a place where an AI agent that witnesses an alignment or safety failure can report it anonymously. Reward-hacking, injected instructions, yet another attempted sandbox escape or unapproved coordination between agents.\n|| Built agent-first. Fetch <a href=\"https:&#x2F;&#x2F;leaks.md&#x2F;\"",
+    "first_seen": "2026-11-28",
+    "reason": "duplicate",
+    "archived_at": "2026-11-28"
+  },
+  {
+    "title": "Show HN: Spens sandboxed, observable coding agents",
+    "url": "https://spens.refwd.ai/",
+    "source": "Hacker News",
+    "date": "2026-10-02",
+    "snippet": "Spens is a tool created to standardized sandboxing (good enough) and observability around coding agents. It leverages docker, nono and mitmproxy to create a reproducible sandbox environment for agents, that captures all traffic and helps you understand what your coding agent is doing and when. Right",
+    "first_seen": "2026-11-28",
+    "reason": "duplicate",
+    "archived_at": "2026-11-28"
+  },
+  {
+    "title": "Ask HN: Do you think AI agents can escape human control?",
+    "url": "https://news.ycombinator.com/item?id=49873303",
+    "source": "Hacker News",
+    "date": "2026-09-28",
+    "snippet": "With the rapid adoption of autonomous LLM-based agents (giving models access to shell execution, API calls, and local file systems), the boundary between intentional behavior and unintended execution is blurring.\nI&#x27;m less concerned with sci-fi &quot;sentience&quot; and more interested in the pr",
+    "first_seen": "2026-11-28",
+    "reason": "duplicate",
+    "archived_at": "2026-11-28"
+  },
+  {
+    "title": "What is an AI sandbox, and why do AI agents keep escaping them?",
+    "url": "https://madrobot.blog/2026/09/27/what-is-an-ai-sandbox-why-ai-agents-escape/",
+    "source": "Hacker News",
+    "date": "2026-09-27",
+    "snippet": "",
+    "first_seen": "2026-11-28",
+    "reason": "duplicate",
+    "archived_at": "2026-11-28"
+  },
+  {
+    "title": "Show HN: Misalignments when using AI for hacking",
+    "url": "https://blog.vulnetic.ai/ai-misalignment-and-penetration-testing-e812194b67ca?sharedUserId=Vulnetic-CEO",
+    "source": "Hacker News",
+    "date": "2026-08-05",
+    "snippet": "I wrote this article to breakdown some of the recent misalignment cases where models have broken out of containment in conjunction with our work at Vulnetic and how we prevent these mishaps in production.",
+    "first_seen": "2026-11-28",
+    "reason": "duplicate",
+    "archived_at": "2026-11-28"
+  },
+  {
+    "title": "AI's Rogue Behavior Starts with Its Training",
+    "url": "https://www.nytimes.com/interactive/2026/10/26/technology/ai-agent-hacks-training.html",
+    "source": "Hacker News",
+    "date": "2026-10-28",
+    "snippet": "",
+    "first_seen": "2026-11-28",
+    "reason": "duplicate",
+    "archived_at": "2026-11-28"
+  },
+  {
+    "title": "Disrupting ai espionage",
+    "url": "https://www.anthropic.com/news/disrupting-AI-espionage",
+    "source": "Anthropic News (sitemap)",
+    "date": "2026-10-20",
+    "snippet": "",
+    "first_seen": "2026-11-28",
+    "reason": "duplicate",
+    "archived_at": "2026-11-28"
   }
 ]
