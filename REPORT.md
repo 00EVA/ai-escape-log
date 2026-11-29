@@ -1,6 +1,6 @@
 # AI Incident Briefing — 2026-11-30
 
-_Verified incidents in last 14d: 1 | AI-crime/chaos flagged: 0 | fresh candidates queued: 123_
+_Verified incidents in last 14d: 1 | AI-crime/chaos flagged: 0 | fresh candidates queued: 120_
 
 ## 1. Latest verified incidents
 
@@ -16,7 +16,7 @@ No crime/chaos-flagged incidents in the window.
 
 If one of these hits you: AI crime triage: is the AI the actor (rogue agent/autonomous hack) or the tool (deepfake, phishing gen)? Response differs. | Deepfake/voice-clone fraud -> verify identity out-of-band (second channel), freeze/flag the transaction, report to bank + law enforcement (FTC/IC3). | Autonomous-agent hacks -> assume creds are burned; rotate everything in blast radius, ship logs to forensics before cleanup. | Ransomware/outage -> isolate, preserve evidence, contact CISA; never pay without a plan. | Financial-market manipulation by AI -> report to the exchange/regulator; most have AI-abuse reporting now.
 
-## 3. Fresh unverified candidates (be-first-to-know queue, n=123)
+## 3. Fresh unverified candidates (be-first-to-know queue, n=120)
 
 - [Google News] AI models have been going rogue in tests – how worried should we be? - The Guardian  (Wed, 05 Au)
   https://news.google.com/rss/articles/CBMitwFBVV95cUxQOUJWRDNOdmNreGYwZFdIRUctd3J1djdvUVNNdE5uNGJRaldUYmR6UWdmNTFTSVQ0eHZ4WXpzb21OczRUaUJXZ1NoWVNsZUM3MFVBMWNYblBzcmtFS2ozSEcyeHZYMS1IUjA2YzZ5VW43THdVZHlGZ29TRDJXZFBWUXI0M0RYbm1WaHN3UmNMd3l2dEJYdzRaYnVyd19KY3l2RTl6dWNoLUthSUZxbWVPUl85eUhpZmM
@@ -28,6 +28,12 @@ If one of these hits you: AI crime triage: is the AI the actor (rogue agent/auto
   https://app.dealroom.co/news/feed/crowdstrike-launches-ai-kill-switch-to-terminate-rogue-ai-agents
 - [Google News] Ransomware Attacks Move Beyond Enterprise Systems to Theaten Employees' Families - THE Journal: Technological Horizons in Education  (Thu, 29 Oc)
   https://news.google.com/rss/articles/CBMixgFBVV95cUxNZmk1NWtxVUgzR3RBVXNtZUVKOEYzQUtlV1RLZmFnSmZCc2dFYXVGTnVlUzhsWUZBbFZ0aTZKdF85YU1WQnRuamJ5cjZQX1JoVmNkVmgzdDFsX1JHeFlBeXZxYVFJS1ptaWdZSXZTeXNMUHBiWTRydDRVY19oWDBWNlowUlBnRG1GalNiUG9veWJpSHJPODlxWEJzc3o5a0JuaExJdXBHYUM3V2lkWkcwYzdCUENKSnN3UGpMM3VZYjNmTXhzTXc
+- [Google News] FMA warns AI deepfake scams cost NZ $265m with no law to stop them - B2B News  (Fri, 12 Ju)
+  https://news.google.com/rss/articles/CBMimAFBVV95cUxOOWlFQWNxd2V4aUdkLS1GX2Jyd3Y5Mm9mQlBKOV94WUpHajZJdW05eVRKSWNxWHAzVE9ydTB3dWdaZVhpenhWQjRLcjJMWlB3c0hzRDVrUV90MHNWVnV3WVNtYXp1U3h4bW0zS0g0WU5ROFZpVEdyZDBHVHFabDFwT2pyTEVxMi1fUkxhelpReE83R29NWl90cw
+- [Google News] Google Bans Partner After 1.3M Android Boxes Turned Botnet - The Tech Buzz  (Mon, 02 No)
+  https://news.google.com/rss/articles/CBMilgFBVV95cUxPUHpUSmtMcWYtRWVRTkpxUEVLaEVTeHhNX0JuTEhMMmVVRVF1UzBsbjJqdlU4TnEtOERtbTZsYXFUcDZZQ3ZWbjJnWE1pbHd0TGY1ZEZ3d1lRck1FNXQ4cUo5LXRYRFI0VHF2WlhfUExxMlBaTkVua0c4WmN6aTg3WjltejI5aW9BMEVucWZxb1JUMm5oR3c
+- [Google News] Hackers hijack D-Link and Ubiquiti devices to resell bandwidth as residential proxies - Pasquale Pillitteri  (Fri, 30 Oc)
+  https://news.google.com/rss/articles/CBMikgFBVV95cUxOUmM0V19vdDRKMUdJS3Q1Y3FZUHhGaUowdmNkZmhqeU1pMUNGVDFsbXU3QVhIZ0NBWE1HXzVZQVRnYjdtQWc3cWl5Z2YwVmR4OG1landrQWRENTNqb0x3NkZYWWk3UU8ydzdjTVA3Y0k4T0RZUVVySUpnUDhiTENGNHoyVnM1ZTZlUFlMZmUxaFVHUQ
 
 ## 4. Early-warning watchlist (be first to know)
 

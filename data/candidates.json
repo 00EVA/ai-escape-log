@@ -8,30 +8,6 @@
     "first_seen": "2026-08-25"
   },
   {
-    "title": "CISA KEV: GitLab Community Edition and Enterprise Edition Integer Overflow or Wraparound Vulnerability",
-    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-97229",
-    "source": "CISA KEV catalog",
-    "date": "2026-10-29",
-    "snippet": "CVE-2026-97229 | GitLab Community Edition and Enterprise Edition | GitLab Community Edition and Enterprise Edition contain a integer overflow or wraparound vulnerability that could allow an unauthenticated user to execute arbitrary code on the GitLab server via a specially crafted regular expression in a CI/CD configuration, due to insufficient regular expression v",
-    "first_seen": "2026-10-29"
-  },
-  {
-    "title": "CISA KEV: Cisco Secure Firewall ASA Software and Cisco Secure FTD Software Unchecked Return Value to NULL Pointer Dereference Vulnerability",
-    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-76418",
-    "source": "CISA KEV catalog",
-    "date": "2026-10-29",
-    "snippet": "CVE-2026-76418 | Cisco Secure Firewall ASA Software and Cisco Secure FTD Software | Cisco Secure Firewall ASA Software and Cisco Secure FTD Software contains an unchecked return value to NULL pointer dereference vulnerability that could allow an unauthenticated, remote attacker to cause the device to reload unexpectedly, resulting in a denial of service (DoS) condition.",
-    "first_seen": "2026-10-29"
-  },
-  {
-    "title": "10 coding agents, one Qwen 3.8 27B, same llama-server: tokens and cache reuse differ more than pass rates",
-    "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xj182d/10_coding_agents_one_qwen_38_27b_same_llamaserver/",
-    "source": "Reddit r/LocalLLaMA",
-    "date": "2026-10-30",
-    "snippet": "   Part 2 of my agent test (part 1 was a 4B model)   Hardware I used: MacBook Pro M5 Max, 64 GB. Qwen 3.8 27B Q4 on llama.cpp, thinking off.    Setup      same model and server for everyone   5 small coding tasks, each with a little trap   each agent locked in a sandbox: it can only touch its own fo",
-    "first_seen": "2026-10-29"
-  },
-  {
     "title": "Feral Intelligence (FI): I think we need a term for uncontrolled AI in the wild",
     "url": "https://www.reddit.com/r/singularity/comments/1xj6zkv/feral_intelligence_fi_i_think_we_need_a_term_for/",
     "source": "Reddit r/singularity",
