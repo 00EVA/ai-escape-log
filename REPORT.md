@@ -1,6 +1,6 @@
-# AI Incident Briefing — 2026-11-29
+# AI Incident Briefing — 2026-11-30
 
-_Verified incidents in last 14d: 1 | AI-crime/chaos flagged: 0 | fresh candidates queued: 120_
+_Verified incidents in last 14d: 1 | AI-crime/chaos flagged: 0 | fresh candidates queued: 116_
 
 ## 1. Latest verified incidents
 
@@ -16,7 +16,7 @@ No crime/chaos-flagged incidents in the window.
 
 If one of these hits you: AI crime triage: is the AI the actor (rogue agent/autonomous hack) or the tool (deepfake, phishing gen)? Response differs. | Deepfake/voice-clone fraud -> verify identity out-of-band (second channel), freeze/flag the transaction, report to bank + law enforcement (FTC/IC3). | Autonomous-agent hacks -> assume creds are burned; rotate everything in blast radius, ship logs to forensics before cleanup. | Ransomware/outage -> isolate, preserve evidence, contact CISA; never pay without a plan. | Financial-market manipulation by AI -> report to the exchange/regulator; most have AI-abuse reporting now.
 
-## 3. Fresh unverified candidates (be-first-to-know queue, n=120)
+## 3. Fresh unverified candidates (be-first-to-know queue, n=116)
 
 - [Google News] AI models have been going rogue in tests – how worried should we be? - The Guardian  (Wed, 05 Au)
   https://news.google.com/rss/articles/CBMitwFBVV95cUxQOUJWRDNOdmNreGYwZFdIRUctd3J1djdvUVNNdE5uNGJRaldUYmR6UWdmNTFTSVQ0eHZ4WXpzb21OczRUaUJXZ1NoWVNsZUM3MFVBMWNYblBzcmtFS2ozSEcyeHZYMS1IUjA2YzZ5VW43THdVZHlGZ29TRDJXZFBWUXI0M0RYbm1WaHN3UmNMd3l2dEJYdzRaYnVyd19KY3l2RTl6dWNoLUthSUZxbWVPUl85eUhpZmM
@@ -34,6 +34,8 @@ If one of these hits you: AI crime triage: is the AI the actor (rogue agent/auto
   https://news.google.com/rss/articles/CBMilgFBVV95cUxPUHpUSmtMcWYtRWVRTkpxUEVLaEVTeHhNX0JuTEhMMmVVRVF1UzBsbjJqdlU4TnEtOERtbTZsYXFUcDZZQ3ZWbjJnWE1pbHd0TGY1ZEZ3d1lRck1FNXQ4cUo5LXRYRFI0VHF2WlhfUExxMlBaTkVua0c4WmN6aTg3WjltejI5aW9BMEVucWZxb1JUMm5oR3c
 - [Google News] Hackers hijack D-Link and Ubiquiti devices to resell bandwidth as residential proxies - Pasquale Pillitteri  (Fri, 30 Oc)
   https://news.google.com/rss/articles/CBMikgFBVV95cUxOUmM0V19vdDRKMUdJS3Q1Y3FZUHhGaUowdmNkZmhqeU1pMUNGVDFsbXU3QVhIZ0NBWE1HXzVZQVRnYjdtQWc3cWl5Z2YwVmR4OG1landrQWRENTNqb0x3NkZYWWk3UU8ydzdjTVA3Y0k4T0RZUVVySUpnUDhiTENGNHoyVnM1ZTZlUFlMZmUxaFVHUQ
+- [Google News] OpenMandriva Linux says contributor tried to sabotage the project - BleepingComputer  (Thu, 09 Ju)
+  https://news.google.com/rss/articles/CBMiswFBVV95cUxOdWxtWWR5cHdEeGpfR2lSRW1haGd6bG56SEJxd045Sy1LQU9CVVk1M0c3Z0pISUZ5M0NUX2JNTXRrc0xEUXdKZUhTWEFyOV9sSndHcmtqYy1ncU8zMmNxZG1tb2ZKMkRkQlozX2kwVUFjb2wwQlhlSi12OE9QSGYxMG9Xd1lDaWJGS083LV9RWGRuR0ZUbTY2cDhNVlBjMUdpLUNhcm9yUnVhN1hRcEk5eVJIONIBuAFBVV95cUxQSE5nLUJqSUJLWGVsTEFLYzI2TXJMN3RqRFJwVW9qVlhXLWpIaUZfZnAyaHNlR0ZSaDB0ei11U1VkNFZfaUxnZVFiR1RERE9EVkxQZDhXSDZ5aW9PNWVVMWVOaFJ5ejlMekpITmg4WHlha3dxc1JMbGNMU3hNWjZ0TzJWelNwdHZGd3d0VVhXVmhPdXh1MFFaRFVoRUVPYUxrWlU0RHRjVkU0S0dsT1hQN2x1SWRLUXda
 
 ## 4. Early-warning watchlist (be first to know)
 
