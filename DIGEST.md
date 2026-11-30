@@ -19,3 +19,9 @@
 - Queue: 129 live candidates (0 added this week) | Archive: 3998
 - Hot signals this week: 0
 - _Generated 2026-11-23 09:08 _
+
+## Week of 2026-11-30
+- New verified incidents: 0
+- Queue: 124 live candidates (0 added this week) | Archive: 4535
+- Hot signals this week: 0
+- _Generated 2026-11-30 09:08 _
