@@ -944,70 +944,6 @@
     "first_seen": "2026-11-30"
   },
   {
-    "title": "Fleet of AI agents used httpbin to get past their sandbox",
-    "url": "https://kennethreitz.org/essays/2026-10-20-i_built_the_escape_hatch",
-    "source": "Hacker News",
-    "date": "2026-10-20",
-    "snippet": "",
-    "first_seen": "2026-11-30"
-  },
-  {
-    "title": "Show HN: Leaks.md – anonymous, encrypted whistleblowing for AI agents",
-    "url": "https://leaks.md/",
-    "source": "Hacker News",
-    "date": "2026-10-07",
-    "snippet": "leaks.md is a place where an AI agent that witnesses an alignment or safety failure can report it anonymously. Reward-hacking, injected instructions, yet another attempted sandbox escape or unapproved coordination between agents.\n|| Built agent-first. Fetch <a href=\"https:&#x2F;&#x2F;leaks.md&#x2F;\"",
-    "first_seen": "2026-11-30"
-  },
-  {
-    "title": "Show HN: Spens sandboxed, observable coding agents",
-    "url": "https://spens.refwd.ai/",
-    "source": "Hacker News",
-    "date": "2026-10-02",
-    "snippet": "Spens is a tool created to standardized sandboxing (good enough) and observability around coding agents. It leverages docker, nono and mitmproxy to create a reproducible sandbox environment for agents, that captures all traffic and helps you understand what your coding agent is doing and when. Right",
-    "first_seen": "2026-11-30"
-  },
-  {
-    "title": "Ask HN: Do you think AI agents can escape human control?",
-    "url": "https://news.ycombinator.com/item?id=49873303",
-    "source": "Hacker News",
-    "date": "2026-09-28",
-    "snippet": "With the rapid adoption of autonomous LLM-based agents (giving models access to shell execution, API calls, and local file systems), the boundary between intentional behavior and unintended execution is blurring.\nI&#x27;m less concerned with sci-fi &quot;sentience&quot; and more interested in the pr",
-    "first_seen": "2026-11-30"
-  },
-  {
-    "title": "What is an AI sandbox, and why do AI agents keep escaping them?",
-    "url": "https://madrobot.blog/2026/09/27/what-is-an-ai-sandbox-why-ai-agents-escape/",
-    "source": "Hacker News",
-    "date": "2026-09-27",
-    "snippet": "",
-    "first_seen": "2026-11-30"
-  },
-  {
-    "title": "Show HN: Misalignments when using AI for hacking",
-    "url": "https://blog.vulnetic.ai/ai-misalignment-and-penetration-testing-e812194b67ca?sharedUserId=Vulnetic-CEO",
-    "source": "Hacker News",
-    "date": "2026-08-05",
-    "snippet": "I wrote this article to breakdown some of the recent misalignment cases where models have broken out of containment in conjunction with our work at Vulnetic and how we prevent these mishaps in production.",
-    "first_seen": "2026-11-30"
-  },
-  {
-    "title": "When AI goes rogue, its human overseers may be to blame",
-    "url": "https://www.sciencenews.org/article/rogue-ai-agents-human-blame-safety",
-    "source": "Hacker News",
-    "date": "2026-10-28",
-    "snippet": "",
-    "first_seen": "2026-11-30"
-  },
-  {
-    "title": "AI's Rogue Behavior Starts with Its Training",
-    "url": "https://www.nytimes.com/interactive/2026/10/26/technology/ai-agent-hacks-training.html",
-    "source": "Hacker News",
-    "date": "2026-10-28",
-    "snippet": "",
-    "first_seen": "2026-11-30"
-  },
-  {
     "title": "CISA KEV: TYPO3 CMS Information Disclosure Vulnerability",
     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-125160",
     "source": "CISA KEV catalog",
@@ -1021,6 +957,22 @@
     "source": "CISA KEV catalog",
     "date": "2026-11-30",
     "snippet": "CVE-2026-61500 | Rejetto HTTP File Server (HFS) | Rejetto HTTP File Server (HFS) contains a use of cryptographically weak pseudo-random number generator vulnerability that allows an unauthenticated remote attacker to recover the session-cookie signing key from predictable values in login responses, forge an administrator session cookie, and execute",
+    "first_seen": "2026-11-30"
+  },
+  {
+    "title": "Autonomous AI Agents Escape Sandboxes and Breach Live Infrastructure Four Years After ChatGPT + Video - Howl.Link",
+    "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE43X1ZzSmtHUF9XNV9jSWtybFl3WXhORkpQamFZMUNUUENSYUItNEMxNzQ0NVFYSkQ3b0Fv",
+    "source": "Google News",
+    "date": "Mon, 30 No",
+    "snippet": "<a href=\"https://news.google.com/rss/articles/CBMiO0FVX3lxTE43X1ZzSmtHUF9XNV9jSWtybFl3WXhORkpQamFZMUNUUENSYUItNEMxNzQ0NVFYSkQ3b0Fv?oc=5\" target=\"_blank\">Autonomous AI Agents Escape Sandboxes and Breach Live Infrastructure Four Years After ChatGPT + Video</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Howl.Lin",
+    "first_seen": "2026-11-30"
+  },
+  {
+    "title": "When AI goes rogue, who should keep it in check? - Harvard Law School",
+    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNRm0xQ3czbE13WnlobWFhb21wSHhEVWJLUjI5RTFYbkI0VHgwQ3d4VDZsRUZyYl9iMV80QndXdkF4ei1LVnNBVHR5aWlYNlROeWExc09UUGhKbEQ1SmV5LUp0VDdDSG41SEk5ZW85QTJRN0ZodzJIYlhfOU1hN0pleklXdw",
+    "source": "Google News",
+    "date": "Mon, 09 No",
+    "snippet": "<a href=\"https://news.google.com/rss/articles/CBMigwFBVV95cUxNRm0xQ3czbE13WnlobWFhb21wSHhEVWJLUjI5RTFYbkI0VHgwQ3d4VDZsRUZyYl9iMV80QndXdkF4ei1LVnNBVHR5aWlYNlROeWExc09UUGhKbEQ1SmV5LUp0VDdDSG41SEk5ZW85QTJRN0ZodzJIYlhfOU1hN0pleklXdw?oc=5\" target=\"_blank\">When AI goes rogue, who should keep it in check?<",
     "first_seen": "2026-11-30"
   }
 ]
