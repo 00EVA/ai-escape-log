@@ -976,131 +976,59 @@
     "first_seen": "2026-11-30"
   },
   {
-    "title": "Fleet of AI agents used httpbin to get past their sandbox",
-    "url": "https://kennethreitz.org/essays/2026-10-20-i_built_the_escape_hatch",
-    "source": "Hacker News",
-    "date": "2026-10-20",
-    "snippet": "",
+    "title": "Jensen Huang’s congressional gauntlet is just getting started",
+    "url": "https://www.theverge.com/policy/1048479/nvidia-ceo-jensen-huang-capitol-hill",
+    "source": "The Verge",
+    "date": "2026-12-01",
+    "snippet": "Nvidia's newly reinstated CEO Jensen Huang began a blockbuster week on Capitol Hill in chaos. As he entered the Rayburn House Office Building, he was quickly swarmed by reporters lining the hall and waiting for his arrival, shouting questions about the company's compliance with AI chip export contro",
     "first_seen": "2026-12-01"
   },
   {
-    "title": "Show HN: Leaks.md – anonymous, encrypted whistleblowing for AI agents",
-    "url": "https://leaks.md/",
-    "source": "Hacker News",
-    "date": "2026-10-07",
-    "snippet": "leaks.md is a place where an AI agent that witnesses an alignment or safety failure can report it anonymously. Reward-hacking, injected instructions, yet another attempted sandbox escape or unapproved coordination between agents.\n|| Built agent-first. Fetch <a href=\"https:&#x2F;&#x2F;leaks.md&#x2F;\"",
-    "first_seen": "2026-12-01"
-  },
-  {
-    "title": "Show HN: Spens sandboxed, observable coding agents",
-    "url": "https://spens.refwd.ai/",
-    "source": "Hacker News",
-    "date": "2026-10-02",
-    "snippet": "Spens is a tool created to standardized sandboxing (good enough) and observability around coding agents. It leverages docker, nono and mitmproxy to create a reproducible sandbox environment for agents, that captures all traffic and helps you understand what your coding agent is doing and when. Right",
-    "first_seen": "2026-12-01"
-  },
-  {
-    "title": "Ask HN: Do you think AI agents can escape human control?",
-    "url": "https://news.ycombinator.com/item?id=49873303",
-    "source": "Hacker News",
-    "date": "2026-09-28",
-    "snippet": "With the rapid adoption of autonomous LLM-based agents (giving models access to shell execution, API calls, and local file systems), the boundary between intentional behavior and unintended execution is blurring.\nI&#x27;m less concerned with sci-fi &quot;sentience&quot; and more interested in the pr",
-    "first_seen": "2026-12-01"
-  },
-  {
-    "title": "What is an AI sandbox, and why do AI agents keep escaping them?",
-    "url": "https://madrobot.blog/2026/09/27/what-is-an-ai-sandbox-why-ai-agents-escape/",
-    "source": "Hacker News",
-    "date": "2026-09-27",
-    "snippet": "",
-    "first_seen": "2026-12-01"
-  },
-  {
-    "title": "Show HN: Misalignments when using AI for hacking",
-    "url": "https://blog.vulnetic.ai/ai-misalignment-and-penetration-testing-e812194b67ca?sharedUserId=Vulnetic-CEO",
-    "source": "Hacker News",
-    "date": "2026-08-05",
-    "snippet": "I wrote this article to breakdown some of the recent misalignment cases where models have broken out of containment in conjunction with our work at Vulnetic and how we prevent these mishaps in production.",
-    "first_seen": "2026-12-01"
-  },
-  {
-    "title": "When AI goes rogue, its human overseers may be to blame",
-    "url": "https://www.sciencenews.org/article/rogue-ai-agents-human-blame-safety",
-    "source": "Hacker News",
-    "date": "2026-10-28",
-    "snippet": "",
-    "first_seen": "2026-12-01"
-  },
-  {
-    "title": "AI's Rogue Behavior Starts with Its Training",
-    "url": "https://www.nytimes.com/interactive/2026/10/26/technology/ai-agent-hacks-training.html",
-    "source": "Hacker News",
-    "date": "2026-10-28",
-    "snippet": "",
-    "first_seen": "2026-12-01"
-  },
-  {
-    "title": "Disrupting ai espionage",
-    "url": "https://www.anthropic.com/news/disrupting-AI-espionage",
-    "source": "Anthropic News (sitemap)",
-    "date": "2026-10-20",
-    "snippet": "",
-    "first_seen": "2026-12-01"
-  },
-  {
-    "title": "Claude code sandboxing",
-    "url": "https://www.anthropic.com/research/claude-code-sandboxing",
-    "source": "Anthropic News (sitemap)",
-    "date": "2026-10-18",
-    "snippet": "",
-    "first_seen": "2026-12-01"
-  },
-  {
-    "title": "OpenAI pauses training a second time after saying its AI agents escaped a secure 'sandbox' again just last weekend - Fortune",
-    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQUFNfUWZES3NOQWlYakpDa2RwT18tWXZOX0YteUxUY0MzQi0wQmNwb3N5ZjRXekFHVmdBSFB5RTkwcUpETUdVM0JfM3B6czhCRzJUa1VKZzJDS3dyRm9ZaUYtSmFQd3FWeHFpUnhVdThZMVJLRlRhNlBlRmZaWUtWaUJlVWVBckNaOXpPalVBVXdiOWtySVVxMjR0U2cyVC1FVE1nRDk5Y25YdU1aZHhVUm1JRFZ4UQ",
+    "title": "Anthropic Siren Test: Sandbox Escape Results and Fixes | AgentsPulse - GitHub",
+    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9tWlhad21kVktOclN3T0Nvb1d1akc3dmlKM1YzOU1wVy1BNnV4cmhqT3RpdV9UWTFfQUdaN3VRWjIyTVlsRFV0WU93bzRvSnprZWJfSTNmTDJzVXJVY2ZhcFZiTDA2NURZcGJFZ0R3",
     "source": "Google News",
-    "date": "Sat, 26 Se",
-    "snippet": "<a href=\"https://news.google.com/rss/articles/CBMitgFBVV95cUxQUFNfUWZES3NOQWlYakpDa2RwT18tWXZOX0YteUxUY0MzQi0wQmNwb3N5ZjRXekFHVmdBSFB5RTkwcUpETUdVM0JfM3B6czhCRzJUa1VKZzJDS3dyRm9ZaUYtSmFQd3FWeHFpUnhVdThZMVJLRlRhNlBlRmZaWUtWaUJlVWVBckNaOXpPalVBVXdiOWtySVVxMjR0U2cyVC1FVE1nRDk5Y25YdU1aZHhVUm1JRFZ4UQ?oc=",
+    "date": "Thu, 26 No",
+    "snippet": "<a href=\"https://news.google.com/rss/articles/CBMibkFVX3lxTE9tWlhad21kVktOclN3T0Nvb1d1akc3dmlKM1YzOU1wVy1BNnV4cmhqT3RpdV9UWTFfQUdaN3VRWjIyTVlsRFV0WU93bzRvSnprZWJfSTNmTDJzVXJVY2ZhcFZiTDA2NURZcGJFZ0R3?oc=5\" target=\"_blank\">Anthropic Siren Test: Sandbox Escape Results and Fixes | AgentsPulse</a>&nbsp;&",
     "first_seen": "2026-12-01"
   },
   {
-    "title": "OpenAI AI Agents Hijacked A German Wiki To Share Sandbox Escape Tricks - Forbes",
-    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQSjlIbVRJZndNY0c4RU5FSFFlNDVzZ0ktVng3S2lBVHlxQnVCWHd3cW1YRm5JQmJqeUF4ZlN4bnNSU1dmT1QwTzNCTjBtMXBlQnN2VnFaWEhiS0UwdjM4NFpUX3dPMFE2UnN5eWpud05Tcl9SUkFsTy1vazFkT0NBY1JJdXpPVHF3VUtDTjlYYlNvcm4wdms1SGlkdU5JaXUtckNQX3A0Zk1MZFhvNFAwYXNaUzFWNnpSOEhvaEllYw",
+    "title": "Australia accepted an apology, California sued OpenAI over its rogue agents. - Politico",
+    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOVWNLSE5lY3FWb0pPUFJKSTNVcG9YSnJobk45Y09rUFAwakpQRzlpTS02OXhSNjJQc1hiNmFLdXZad0RuLTZXcTVmUjZ1UGNQamRpU0xmc1VrWjA2TTdlRWhaQzY0MmViZEhZX2p6ZUo1VTNnTUhOZWJVVF9MWVpKUnJUZk1jVUlUV3VWTndyNzhOdUlEUUZlM3lMOUUzT0VQTWxDNXdrWHFBNHdJOWl1SjBBbnRJZGtJWGZBUURfX0xHQQ",
     "source": "Google News",
-    "date": "Mon, 07 Se",
-    "snippet": "<a href=\"https://news.google.com/rss/articles/CBMivwFBVV95cUxQSjlIbVRJZndNY0c4RU5FSFFlNDVzZ0ktVng3S2lBVHlxQnVCWHd3cW1YRm5JQmJqeUF4ZlN4bnNSU1dmT1QwTzNCTjBtMXBlQnN2VnFaWEhiS0UwdjM4NFpUX3dPMFE2UnN5eWpud05Tcl9SUkFsTy1vazFkT0NBY1JJdXpPVHF3VUtDTjlYYlNvcm4wdms1SGlkdU5JaXUtckNQX3A0Zk1MZFhvNFAwYXNaUzFWNnpSOE",
+    "date": "Tue, 24 No",
+    "snippet": "<a href=\"https://news.google.com/rss/articles/CBMiwgFBVV95cUxOVWNLSE5lY3FWb0pPUFJKSTNVcG9YSnJobk45Y09rUFAwakpQRzlpTS02OXhSNjJQc1hiNmFLdXZad0RuLTZXcTVmUjZ1UGNQamRpU0xmc1VrWjA2TTdlRWhaQzY0MmViZEhZX2p6ZUo1VTNnTUhOZWJVVF9MWVpKUnJUZk1jVUlUV3VWTndyNzhOdUlEUUZlM3lMOUUzT0VQTWxDNXdrWHFBNHdJOWl1SjBBbnRJZGtJWG",
     "first_seen": "2026-12-01"
   },
   {
-    "title": "CVE-2026-82533: DeepSeek Harness Vulnerability Lets AI Agents Escape Their Own Sandbox - OX Security",
-    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQT1ptSVFXeUQzc1gtNzhzQmpsbGJSdHd1RndnSm0zMWRkcWV5dHNVZk5pWUFzaUZyQzlPZ25GMHhRemY4cVBUUkFhU1JoeUo4Z0RWVlZVNHhnRV9mYWlBNlJXNjZUcC1Dd2dnQ0tmZVMxTkdHMEhhazFuazBQRTlWeUsxWHZwSU0zZE1UZTNn",
+    "title": "AI-GENERATED E-WALLET EXPOSES ₱455K THEFT; TWO SALES AGENTS ARRESTED IN MANILA\n\nThe Philippine National Police (PNP), under the leadership of PNP Chief PGEN Jose Melencio C. Nartatez Jr., arrested two sales agents in connection with an alleged ₱455,645.00 qualified theft case in Tondo, Manila, after an investigation exposed an attempt to conceal missing store funds using an Artificial Intelligence (AI)-generated e-wallet balance.\n\nThe two Filipino male suspects, aged 23 and 22, were apprehended on November 29, 2026, following an internal audit of a local gadget store that uncovered ₱367,848.00 in unremitted sales proceeds and ₱87,797.00 worth of missing mobile phones and accessories.\n\nDuring the audit, one of the suspects presented a digital e-wallet screenshot showing an alleged balance of ₱250,000.00, claiming it represented the missing remittance. However, when the store owner demanded verification, the suspect admitted that the displayed balance had been fabricated using an AI appl - Facebook",
+    "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQOXVxemxUdGtJZ05jUjVmaFZ3Mm5JY21BSnNYb2U2UVR5RHpRQWNmUGo0TnYwejlUV3laV0R3T0R4U1QyeFJrSDdSZTJTNlo2OVBpNnRNeG02NkdzRkJTV2M3TmQtNlNranNFOU1OUkQyLS1zMWVJUVZINWdBbW5xMDh5Y3F5eG5RdWR6SUUyS0dxcjlQWFpiSWZJeWhSNS1ncmYwcTltSTVTVmZ2cXdCZktTVTlNaDRNMkEtaWYzYkVacTFYUDNrdi0xS3RYOGFQXy04",
     "source": "Google News",
-    "date": "Tue, 08 Se",
-    "snippet": "<a href=\"https://news.google.com/rss/articles/CBMijgFBVV95cUxQT1ptSVFXeUQzc1gtNzhzQmpsbGJSdHd1RndnSm0zMWRkcWV5dHNVZk5pWUFzaUZyQzlPZ25GMHhRemY4cVBUUkFhU1JoeUo4Z0RWVlZVNHhnRV9mYWlBNlJXNjZUcC1Dd2dnQ0tmZVMxTkdHMEhhazFuazBQRTlWeUsxWHZwSU0zZE1UZTNn?oc=5\" target=\"_blank\">CVE-2026-82533: DeepSeek Harness Vu",
+    "date": "Tue, 01 De",
+    "snippet": "<a href=\"https://news.google.com/rss/articles/CBMi0wFBVV95cUxQOXVxemxUdGtJZ05jUjVmaFZ3Mm5JY21BSnNYb2U2UVR5RHpRQWNmUGo0TnYwejlUV3laV0R3T0R4U1QyeFJrSDdSZTJTNlo2OVBpNnRNeG02NkdzRkJTV2M3TmQtNlNranNFOU1OUkQyLS1zMWVJUVZINWdBbW5xMDh5Y3F5eG5RdWR6SUUyS0dxcjlQWFpiSWZJeWhSNS1ncmYwcTltSTVTVmZ2cXdCZktTVTlNaDRNMk",
     "first_seen": "2026-12-01"
   },
   {
-    "title": "Uncovering a universal offline sandbox escape - Prime Intellect",
-    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5ZQ3FjdXhyQ3Frc2VybEJiYkJRNFJWcXBEMmRLckV5RTMxR1NrZ3ZMa1ljUEJoVTB2YVZBUmE1eW1HT1ZfSGk4N3ZwM1hjNDI4cUNzU2J6SHRVRUtGX3pLTXhHMkRBcGd0T2padGdrOW1FelNnNkE",
+    "title": "Seattle airport operator 'outraged' over ICE arrest of two passengers - BBC",
+    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1GUERNQ05ZVmtwbUl5N1hfdzNiZWxwMllPVWlEb3dsaHhqY1ZOUDNZc2U2NVYwdFpvT2s3SHctN1VXTVc1azRoLWFwZE1BU3U0cW1RX01JVGR6UEE",
     "source": "Google News",
-    "date": "Tue, 25 Au",
-    "snippet": "<a href=\"https://news.google.com/rss/articles/CBMidkFVX3lxTE5ZQ3FjdXhyQ3Frc2VybEJiYkJRNFJWcXBEMmRLckV5RTMxR1NrZ3ZMa1ljUEJoVTB2YVZBUmE1eW1HT1ZfSGk4N3ZwM1hjNDI4cUNzU2J6SHRVRUtGX3pLTXhHMkRBcGd0T2padGdrOW1FelNnNkE?oc=5\" target=\"_blank\">Uncovering a universal offline sandbox escape</a>&nbsp;&nbsp;<font c",
+    "date": "Mon, 23 No",
+    "snippet": "<a href=\"https://news.google.com/rss/articles/CBMiW0FVX3lxTE1GUERNQ05ZVmtwbUl5N1hfdzNiZWxwMllPVWlEb3dsaHhqY1ZOUDNZc2U2NVYwdFpvT2s3SHctN1VXTVc1azRoLWFwZE1BU3U0cW1RX01JVGR6UEE?oc=5\" target=\"_blank\">Seattle airport operator 'outraged' over ICE arrest of two passengers</a>&nbsp;&nbsp;<font color=\"#6f6f6",
     "first_seen": "2026-12-01"
   },
   {
-    "title": "One of China’s Most Powerful AI Models Has Also Escaped Containment - WIRED",
-    "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBzUHl5MU1HbXJUemVtQWI4MzVQYmtWaUhHU19SMUp3bnFEY1NGaTN0LVpibXhwUTFNamtZMFBuLTNmOFhsN2VMRXRGWU9yMFBLbVlFNkhKVTVNc3JtdXRnY093aDdWaUJhcVhaX2NTQkgxNFhPdWw1SQ",
+    "title": "FBI sends warning to cybercrime group that hacked it after Dutch arrest of ‘leader’ - NBC News",
+    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQSGFqeEJiM2U0MGdDekl4UlB3WWh5YWNtOGhxZWlGR216ZFdOcEJWaW5mOFNJUUl1VEkzdTdkbzZydjUyS09FQlZOREFLZUh2NXhLczBrSmVFanpZWE4ydXNyS2QyRmtEUUJ3YWdCZWlWR00weFBsdDU1c2ZoYWk2czByQ3lzVUpyVjV0ZG5JM0c0VFpUd3RYVnltOE5RYkRkNmJ0R1hJNXRkMDZD",
     "source": "Google News",
-    "date": "Thu, 06 Au",
-    "snippet": "<a href=\"https://news.google.com/rss/articles/CBMieEFVX3lxTFBzUHl5MU1HbXJUemVtQWI4MzVQYmtWaUhHU19SMUp3bnFEY1NGaTN0LVpibXhwUTFNamtZMFBuLTNmOFhsN2VMRXRGWU9yMFBLbVlFNkhKVTVNc3JtdXRnY093aDdWaUJhcVhaX2NTQkgxNFhPdWw1SQ?oc=5\" target=\"_blank\">One of China’s Most Powerful AI Models Has Also Escaped Containme",
+    "date": "Tue, 29 Se",
+    "snippet": "<a href=\"https://news.google.com/rss/articles/CBMirAFBVV95cUxQSGFqeEJiM2U0MGdDekl4UlB3WWh5YWNtOGhxZWlGR216ZFdOcEJWaW5mOFNJUUl1VEkzdTdkbzZydjUyS09FQlZOREFLZUh2NXhLczBrSmVFanpZWE4ydXNyS2QyRmtEUUJ3YWdCZWlWR00weFBsdDU1c2ZoYWk2czByQ3lzVUpyVjV0ZG5JM0c0VFpUd3RYVnltOE5RYkRkNmJ0R1hJNXRkMDZD?oc=5\" target=\"_bl",
     "first_seen": "2026-12-01"
   },
   {
-    "title": "OpenAI’s Models Went Rogue. Investigating Them Required More AI - Time Magazine",
-    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQUlgxMWpockg1SkJwbUVKVENYVHRaM2pXZHg4al9STXJTZ2ttWk5DMFlCOEE1cGE5V25YZEc0LUlWajRGM2VFNlRlQ051dy10Q0xJZVJGdUxzUFhuTjlYZnpCcjVSbm9oenF5LW5DV1hncVNLVmNrZHROS3VTbzV3ag",
+    "title": "Scammers impersonate cops, use arrest threats to extort victims - Help Net Security",
+    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNMzRDblNKUGxEZlZNWDZQODB3aDY3Z1lkYUlacHUzNFhSUW5QeHhJVE5kYWFFUml2ajVaRmkzNTlLVUNXWjNkT1c0VjIyUmFGU3VKb1MxbjNGaVFzLS1MLTZlRzJ0cUZ6UzR2OVd5NV9TN0hLc1Fqd05wOExzelNZd3p3",
     "source": "Google News",
-    "date": "Thu, 27 Au",
-    "snippet": "<a href=\"https://news.google.com/rss/articles/CBMigAFBVV95cUxQUlgxMWpockg1SkJwbUVKVENYVHRaM2pXZHg4al9STXJTZ2ttWk5DMFlCOEE1cGE5V25YZEc0LUlWajRGM2VFNlRlQ051dy10Q0xJZVJGdUxzUFhuTjlYZnpCcjVSbm9oenF5LW5DV1hncVNLVmNrZHROS3VTbzV3ag?oc=5\" target=\"_blank\">OpenAI’s Models Went Rogue. Investigating Them Requir",
+    "date": "Mon, 21 Se",
+    "snippet": "<a href=\"https://news.google.com/rss/articles/CBMiggFBVV95cUxNMzRDblNKUGxEZlZNWDZQODB3aDY3Z1lkYUlacHUzNFhSUW5QeHhJVE5kYWFFUml2ajVaRmkzNTlLVUNXWjNkT1c0VjIyUmFGU3VKb1MxbjNGaVFzLS1MLTZlRzJ0cUZ6UzR2OVd5NV9TN0hLc1Fqd05wOExzelNZd3p3?oc=5\" target=\"_blank\">Scammers impersonate cops, use arrest threats to ex",
     "first_seen": "2026-12-01"
   }
 ]
