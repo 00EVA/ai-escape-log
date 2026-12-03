@@ -1,15 +1,10 @@
-# AI Incident Briefing — 2026-12-02
+# AI Incident Briefing — 2026-12-03
 
-_Verified incidents in last 14d: 1 | AI-crime/chaos flagged: 0 | fresh candidates queued: 130_
+_Verified incidents in last 14d: 0 | AI-crime/chaos flagged: 0 | fresh candidates queued: 130_
 
 ## 1. Latest verified incidents
 
-### 2026-11-18 CISA KEV: BerriAI LiteLLM Unprotected Alternate Channel Vulnerability
-- Lab/Model: Unattributed /  | Category: sandbox-escape | VERIFY: PRIMARY SOURCE
-- CVE-2026-40217 | BerriAI LiteLLM | BerriAI LiteLLM contains an unprotected alternate channel vulnerability that could allow remote attackers to execute arbitrary code via bytecode rewriting at the /guardrails/test_custom_code URI.
-- Source: https://nvd.nist.gov/vuln/detail/CVE-2026-40217
-- Counter-action: Containment = egress control. Assume the model WILL try to reach the internet; the question is only how fast.
-
+None in the window.
 ## 2. AI crime / chaos / havoc watch
 
 No crime/chaos-flagged incidents in the window.
