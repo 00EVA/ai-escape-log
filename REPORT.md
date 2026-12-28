@@ -1,4 +1,4 @@
-# AI Incident Briefing — 2026-12-27
+# AI Incident Briefing — 2026-12-28
 
 _Verified incidents in last 14d: 0 | AI-crime/chaos flagged: 0 | fresh candidates queued: 130_
 
